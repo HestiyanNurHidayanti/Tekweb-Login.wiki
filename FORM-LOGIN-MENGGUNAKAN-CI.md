@@ -78,6 +78,23 @@ File Home.php
 <img width="431" alt="git" src="https://user-images.githubusercontent.com/62326991/86989901-9b831a80-c1c5-11ea-9921-dfd50a27d779.png">
 
 22. Cara push : 
+git config --global user.name "HestiyanNurHidayanti"
+
+git config --global user.email "hestiyan1800016146@webmail.uad.ac.id"
+
+git init
+
+git add .
+
+git commit -m "form login-form"
+
+git remote add origin https://github.com/HestiyanNurHidayanti/Form-Login-dengan-CI.git
+
+git push origin master
+
+done
+
+# note : tidak ada screenshot saat push karena lupa
 
 
 
