@@ -77,5 +77,7 @@ File Home.php
 21. Jangan lupa Push setelah program berhasil
 <img width="431" alt="git" src="https://user-images.githubusercontent.com/62326991/86989901-9b831a80-c1c5-11ea-9921-dfd50a27d779.png">
 
+22. Cara push : 
+
 
 
